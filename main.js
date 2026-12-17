@@ -1,6 +1,4 @@
-/* ==================================================
-   01. MOBILE NAVIGATION
-   ================================================== */
+/* 01. MOBILE NAVIGATION */
 
    const menuToggle = document.querySelector('.menu-toggle');
    const navigation = document.querySelector('#navigation');
@@ -33,9 +31,7 @@
    });
    
    
-   /* ==================================================
-      02. PRINT AND SAVE AS PDF
-      ================================================== */
+   /* 02. PRINT AND SAVE AS PDF */
    
    const printButton = document.querySelector('.print-button');
    
@@ -46,9 +42,7 @@
    });
    
    
-   /* ==================================================
-      03. LPI SCORE GAP CALCULATION
-      ================================================== */
+   /* 03. LPI SCORE GAP CALCULATION */
    
    const chart = document.querySelector('#lpi-chart');
    const chartRows = chart.querySelectorAll('.chart-row');
@@ -81,9 +75,7 @@
    });
    
    
-   /* ==================================================
-      04. SHOW AND HIDE LPI SCORE GAPS
-      ================================================== */
+   /* 04. SHOW AND HIDE LPI SCORE GAPS */
    
    const chartToggle = document.querySelector('.chart-toggle');
    
@@ -106,9 +98,7 @@
    });
    
    
-   /* ==================================================
-      05. ACTIVE NAVIGATION ON SCROLL
-      ================================================== */
+   /* 05. ACTIVE NAVIGATION ON SCROLL */
    
    // Check whether the browser supports IntersectionObserver
    

@@ -1833,3 +1833,47 @@ figcaption {
     }
 
 }
+
+/* ==================================================
+   References
+   ================================================== */
+
+   .reference-list {
+    max-width: 850px;
+    margin-top: 25px;
+}
+
+.reference-list p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: var(--muted);
+    padding-left: 28px;
+    text-indent: -28px;
+    margin-bottom: 18px;
+    overflow-wrap: anywhere;
+}
+
+.reference-list a {
+    color: var(--green);
+    text-decoration: underline;
+}
+
+
+/* Print Layout */
+
+@media print {
+
+    .reference-list p {
+        font-size: 10pt;
+        line-height: 1.6;
+        padding-left: 20px;
+        text-indent: -20px;
+        margin-bottom: 12px;
+        break-inside: avoid;
+    }
+
+    .reference-list a {
+        color: inherit;
+    }
+
+}
