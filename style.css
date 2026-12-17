@@ -1877,3 +1877,20 @@ figcaption {
     }
 
 }
+
+/* Project Website Links */
+
+.project-link {
+    display: inline-block;
+    margin-top: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--green);
+    text-decoration: none;
+    border-bottom: 1px solid var(--green);
+    transition: opacity 0.2s ease;
+}
+
+.project-link:hover {
+    opacity: 0.65;
+}
